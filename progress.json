@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:30:20.914Z",
+  "generated_at": "2026-12-03T15:31:51.246Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -117,6 +117,19 @@
       "last_pushed_at": "2026-12-02T05:30:19.892Z",
       "language": "python",
       "lines": 4
+    },
+    "problem:22": {
+      "kind": "problem",
+      "id": "22",
+      "title": "Sigmoid Activation Function Understanding",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/22",
+      "path": "problems/0022-sigmoid-activation-function-understanding",
+      "first_solved_at": "2026-12-03T15:31:49.538Z",
+      "last_pushed_at": "2026-12-03T15:31:49.538Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
